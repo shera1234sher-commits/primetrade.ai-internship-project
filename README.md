@@ -1,0 +1,1 @@
+# primetrade.ai-internship-project
